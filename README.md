@@ -27,20 +27,20 @@ Mais do que um projeto acadêmico, este sistema representa a aplicação da prog
 
 *  **Cadastro e Edição de Residências:** Registro inicial e gerenciamento do nome do local e quantidade de moradores.
 *  **Registro de Consumo:** Lançamento facilitado do volume de água diário utilizado em litros (L).
-*  **Painel Estatístico:** Exibição do consumo total, média diária, maior/menor consumo registrado e histórico geral[cite: 1, 2].
+*  **Painel Estatístico:** Exibição do consumo total, média diária, maior/menor consumo registrado e histórico geral.
 *  **Cálculo do ECO SCORE:** Uma nota inteligente de 0 a 100 baseada na meta recomendada de 150L diários por pessoa.
-*  **Estimativa da Conta de Água:** Cálculo aproximado do valor da conta com base em faixas de tarifação progressiva por m³[cite: 1, 2].
-*  **Alertas e Dicas:** Recomendações personalizadas de economia e avisos automáticos caso o consumo ultrapasse 30% da média[cite: 1, 2].
-*  **Persistência Local:** Salvamento e carregamento automático das informações em formato JSON[cite: 1, 2].
+*  **Estimativa da Conta de Água:** Cálculo aproximado do valor da conta com base em faixas de tarifação progressiva por m³.
+*  **Alertas e Dicas:** Recomendações personalizadas de economia e avisos automáticos caso o consumo ultrapasse 30% da média.
+*  **Persistência Local:** Salvamento e carregamento automático das informações em formato JSON.
 
 ---
 
 ## 🛠 Tecnologias e Conceitos
 
 - **Linguagem:** Python 🐍
-- **Persistência:** JSON 📄 (Tratamento e manipulação de arquivos locais estruturados)[cite: 1]
-- **Arquitetura:** Programação Modular 🧠 (Separação entre interface e funções de negócios)[cite: 1, 2]
-- **Robustez:** Validação de entradas com tratamento de erros e exceções (`try/except`)[cite: 1].
+- **Persistência:** JSON 📄 (Tratamento e manipulação de arquivos locais estruturados)
+- **Arquitetura:** Programação Modular 🧠 (Separação entre interface e funções de negócios)
+- **Robustez:** Validação de entradas com tratamento de erros e exceções (`try/except`)
 
 ---
 
@@ -56,7 +56,7 @@ Mais do que um projeto acadêmico, este sistema representa a aplicação da prog
 
 ## 🌱 ECO SCORE
 
-O sistema calcula automaticamente um índice baseado no limite ideal de consumo por morador e classifica a residência conforme a tabela abaixo[cite: 1]:
+O sistema calcula automaticamente um índice baseado no limite ideal de consumo por morador e classifica a residência conforme a tabela abaixo:
 
 | ECO SCORE | Classificação | Situação Prática |
 | :--- | :--- | :--- |
@@ -70,7 +70,7 @@ O sistema calcula automaticamente um índice baseado no limite ideal de consumo 
 
 ## 📂 Estrutura do Projeto
 
-A organização dos arquivos segue o modelo de módulos nativos do Python[cite: 1, 2]:
+A organização dos arquivos segue o modelo de módulos nativos do Python:
 
 ```text
 ECOWATER
